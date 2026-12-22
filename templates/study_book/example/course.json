@@ -1,0 +1,10 @@
+{
+  "id": "optics-demo",
+  "name": "几何光学",
+  "subtitle": "薄透镜成像 · 示例课程",
+  "pageLabel": "节",
+  "volumes": {"1":"成像基础", "2":"例题与速记"},
+  "groups": {"1-1":"光线与焦距", "2-2":"薄透镜计算", "2-S":"公式速查"},
+  "shortcuts": ["1-focus","2-ex-image","2-formula"],
+  "aliases": ["焦距 focal", "放大率 magnification"]
+}

@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="12">
+<title>协作任务 · Codex × DeepSeek</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f8;color:#17293b;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;margin:0}
+main{width:93%;max-width:1350px;margin:auto;padding:44px 0}
+header,.cards{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+h1{font-size:32px;letter-spacing:1px;margin:5px 0 22px}b{color:#147468;letter-spacing:2px;font-size:12px}
+time,footer,small{color:#647487;font-size:13px}.cards div{flex:1;min-width:150px;padding:19px 24px;background:white;border-radius:12px;border:1px solid #e2e6ec;color:#516279}
+.cards div:first-child{background:#193548;color:#c5e6e1}.cards strong{font-size:34px;display:block;font-weight:600;color:#142e40}.cards div:first-child strong{color:white}
+article{margin:26px 0 16px;border-radius:14px;overflow:auto;border:1px solid #e2e6ec;background:white}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:left;font-size:14px}
+th,td{padding:16px}th{color:#546478;background:#ebeff3;font-size:13px}td{border-top:1px solid #e4e8ee}
+tr:hover{background:#f9fcfc}small{display:block;white-space:normal;max-width:350px;overflow-wrap:anywhere}
+a{color:#135791;text-decoration:none;margin-right:7px}a:hover{text-decoration:underline}
+span{padding:4px 9px;border-radius:6px;font-size:13px;background:#eff2f6;color:#566379}
+.passed{color:#066754;background:#d8f4ed}.running,.queued{color:#1456b1;background:#e3f0ff}.review{color:#8c5900;background:#fff1d5}
+.failed,.needs_fix,.timeout{color:#a93d40;background:#fce8e6}
+</style><main><header><div><b>CODEX　×　DEEPSEEK HARNESS</b><h1>协作任务</h1></div><time>最后更新　@time</time></header>
+<section class="cards"><div>全部任务<strong>@total</strong></div><div>排队和执行中<strong>@active</strong></div><div>待验收<strong>@review</strong></div><div>已通过<strong>@passed</strong></div></section>
+<article><table><thead><tr><th>任务与检查结果</th><th>状态</th><th>交付</th><th>步骤</th><th>Tokens</th><th>更新时间</th><th>查看</th></tr></thead><tbody>@rows</tbody></table></article>
+<footer>每 12 秒刷新 · 仅显示本地记录　　“已通过”仅指子任务。成品整合和优化后，以 Codex 的最终验收结论为准。历史任务未计入通过数。</footer></main></html>

@@ -1,0 +1,9 @@
+{
+  "title":"交互式复习手册",
+  "version":"1.0",
+  "accept":"Codex 按 templates/study_book/README.md 构建并实测离线阅读、双栏、编辑与备份，核对原图、公式和来源。交付 HTML 与可维护的课程源文件。",
+  "stages":[
+    {"id":"build","title":"按课程来源编写章节","role":"writer","mode":"write","needs":[],"output":"交付约定的章节 Markdown、原页映射和疑点。保留原题数据，区分讲义与自拟变式。","check":"逐段核对覆盖、原页、图片引用、公式与中间过程，确认课程配置和稳定页号可构建。"},
+    {"id":"audit","title":"独立复算与覆盖检查","role":"reviewer","mode":"read","needs":["build"],"output":"根据独立提供的原页及章节复算，报告定位、证据和未核实项。","check":"核实关键数值、符号、读图与疑似笔误。Codex 补验未覆盖内容和浏览器操作。"}
+  ]
+}

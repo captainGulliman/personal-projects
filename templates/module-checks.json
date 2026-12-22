@@ -1,0 +1,15 @@
+{
+  "files": ["count.json", "test_count.py", "chart.png", "refs.json"],
+  "module": {
+    "tests": ["test_count.py"],
+    "counts": [
+      {"source": "data.csv", "keys": ["id"], "path": "count.json", "field": "n"}
+    ],
+    "figures": [
+      {"path": "chart.png", "width": 20, "height": 10}
+    ],
+    "references": [
+      {"source": "approved.json", "path": "refs.json"}
+    ]
+  }
+}
