@@ -1,46 +1,35 @@
-# DeepSeek-Codex-Harness
+# 个人项目集
 
-Windows 上的 Codex 与 DeepSeek Harness 协作框架。用本地文件记录项目计划、分工、验收证据与交接进度，支持独立工作和经授权的协作。
+[English](README_EN.md)
 
-**框架 V3.2-D.3** · **Study Book 1.0.0** · [使用说明](使用说明.md) · [版本记录](CHANGELOG.md)
+这里放了我平时用的工作流和几门课里的编程项目。点击标题看运行说明，点击下面的链接看代码。
 
-## 从哪里开始
+## [工作流](01-Agent-Framework/)
 
-| 目标 | 入口 |
-| --- | --- |
-| 了解项目生命周期和命令 | [系统索引](SYSTEM_INDEX.md) |
-| 配置协作与分工 | [协作手册](docs/协作手册.md) · [协作计量](docs/协作计量.md) |
-| 核对交付与用量 | [模块验收](docs/模块验收.md) · [用量统计](docs/用量统计.md) |
-| 恢复中断的工作 | [等待与交接](docs/等待与交接.md) |
-| 制作离线交互式复习手册 | [Study Book 示例与构建说明](templates/study_book/README.md) |
+用 Codex 和 DeepSeek 分配任务、记录进度、核对交付。
 
-## 环境检查
+[框架说明](01-Agent-Framework/README.md) · [复习手册模板](01-Agent-Framework/templates/study_book/README.md)
 
-本快照沿用 Windows 本地安装布局。部分脚本和规则引用固定路径 D:\experiment 和 D:\ds。请先核对路径，避免覆盖已有工程。完整协作需要自行安装并配置 Codex、DeepSeek Harness 及相应运行环境。仓库不含运行时或登录凭据。
+## [机器学习](02-Machine-Learning/)
 
-在框架根目录使用 PowerShell 检查环境和流程。
+从 NumPy 手写回归模型，到用 CIFAR-10 比较 CNN 和 ViT。
 
-~~~powershell
-.\workflow.cmd doctor
-.\workflow.cmd flows
-~~~
+[回归与分类](02-Machine-Learning/Linear-and-Logistic-Regression/regression.ipynb) · [支持向量机](02-Machine-Learning/Support-Vector-Machine/svm.ipynb) · [CNN 与 ViT](02-Machine-Learning/CNN-and-ViT/cifar10.ipynb)
 
-## 单独试用复习手册
+## [计算机视觉](03-Computer-Vision/)
 
-使用 Python 3.10 或更高版本，在仓库根目录运行以下命令。示例不需要调用模型。请使用尚不存在的示例目录。
+查看神经网络各层的输出，跟踪视频中的特征点，从图片提取打印图案。
 
-~~~powershell
-python templates/study_book/test_book.py
-python templates/study_book/book.py init deliveries/optics/course
-python templates/study_book/book.py build deliveries/optics/course deliveries/optics/Optics.html
-~~~
+[EfficientNetB0](03-Computer-Vision/EfficientNet-Visualization/efficientnet.ipynb) · [光流跟踪](03-Computer-Vision/Optical-Flow-Tracking/optical-flow.ipynb) · [打印图案](03-Computer-Vision/3D-Printing-Pattern/silhouette.ipynb)
 
-用浏览器打开生成的 Optics.html。阅读器内置 [KaTeX 及其许可](templates/study_book/reader/assets/LICENSE-KaTeX.txt)。
+## [数据分析](04-Data-Science/)
 
-## 快照范围
+整理酒店预订记录，预测房价和订单取消情况。
 
-本仓库从脱敏后的框架快照开始记录历史。保留框架代码、测试、工作流、规则、模板和通用文档。实际任务、项目记忆、个人资料、成品、运行日志、账号配置与原仓库提交历史均未随快照发布。恢复真实项目还需要单独保管的项目数据。
+[数据清洗与房价回归](04-Data-Science/Hotel-Booking-Analysis/hotel.ipynb) · [取消预测](04-Data-Science/Hotel-Booking-Analysis/cancellation.ipynb)
 
-## 课程项目
+## [C++ 算法](05-AI-Algorithms/)
 
-[浏览项目源码与运行说明](portfolio/README.md) · 机器学习、计算机视觉、酒店预订分析和 C++ 搜索算法。
+用搜索、约束满足和决策树解决三个经典问题。
+
+[八数码](05-AI-Algorithms/Eight-Puzzle/) · [N 皇后](05-AI-Algorithms/N-Queens/) · [餐馆等位预测](05-AI-Algorithms/ID3-Decision-Tree/)
