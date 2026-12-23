@@ -40,3 +40,7 @@ python templates/study_book/book.py build deliveries/optics/course deliveries/op
 ## 快照范围
 
 本仓库从脱敏后的框架快照开始记录历史。保留框架代码、测试、工作流、规则、模板和通用文档。实际任务、项目记忆、个人资料、成品、运行日志、账号配置与原仓库提交历史均未随快照发布。恢复真实项目还需要单独保管的项目数据。
+
+## 课程项目
+
+[浏览项目源码与运行说明](portfolio/README.md) · 机器学习、计算机视觉、酒店预订分析和 C++ 搜索算法。

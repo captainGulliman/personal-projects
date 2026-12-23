@@ -52,3 +52,7 @@ account.yml
 .env*
 
 !/README.md
+!/portfolio/
+/portfolio/**/.ipynb_checkpoints/
+/portfolio/**/*.csv
+/portfolio/**/*.exe
